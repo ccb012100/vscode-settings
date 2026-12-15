@@ -241,9 +241,6 @@
   "explorer.incrementalNaming": "smart",
   "explorer.openEditors.sortOrder": "alphabetical",
   "extensions.autoUpdate": "on",
-  "extensions.experimental.affinity": {
-    "wenfangdu.jump": 1
-  },
   "files.associations": {
     ".gitignore_global": "txt",
     "*.adoc": "asciidoc",
@@ -386,9 +383,6 @@
     "https://www.schemastore.org/": true
   },
   "json.schemas": [],
-  "jump.display.backgroundColor": "#0000FF",
-  "jump.display.color": "#ffffff",
-  "jump.primaryCharset": "asdfjklweruioxcvmzghqpty",
   "lldb.library": "/Library/Developer/CommandLineTools/Library/PrivateFrameworks/LLDB.framework/Versions/A/LLDB",
   "lldb.launch.expressions": "native",
   "makefile.configureOnOpen": false,
