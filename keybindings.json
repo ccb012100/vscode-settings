@@ -3000,46 +3000,6 @@
     "command": "workbench.action.switchWindow"
   },
   {
-    "key": "alt+;",
-    "command": "jump-extension.jump-to-the-end-of-a-word",
-    "when": "editorTextFocus"
-  },
-  {
-    "key": "alt+q alt+w",
-    "command": "-jump-extension.jump-to-the-end-of-a-word",
-    "when": "editorTextFocus"
-  },
-  {
-    "key": "ctrl+;",
-    "command": "jump-extension.jump-to-the-start-of-a-word",
-    "when": "editorTextFocus"
-  },
-  {
-    "key": "alt+q alt+q",
-    "command": "-jump-extension.jump-to-the-start-of-a-word",
-    "when": "editorTextFocus"
-  },
-  {
-    "key": "shift+alt+;",
-    "command": "jump-extension.select-to-the-end-of-a-word",
-    "when": "editorTextFocus"
-  },
-  {
-    "key": "alt+q alt+r",
-    "command": "-jump-extension.select-to-the-end-of-a-word",
-    "when": "editorTextFocus"
-  },
-  {
-    "key": "ctrl+shift+;",
-    "command": "jump-extension.select-to-the-start-of-a-word",
-    "when": "editorTextFocus"
-  },
-  {
-    "key": "alt+q alt+e",
-    "command": "-jump-extension.select-to-the-start-of-a-word",
-    "when": "editorTextFocus"
-  },
-  {
     "key": "shift+alt+k",
     "command": "editor.action.insertCursorAbove",
     "when": "editorTextFocus"
@@ -3811,6 +3771,36 @@
   {
     "key": "alt+h",
     "command": "bookmarks.jumpToPrevious",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+;",
+    "command": "zoomiz.jump",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "alt+f",
+    "command": "-zoomiz.jump",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "s",
+    "command": "-zoomiz.jump",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "s",
+    "command": "-zoomiz.jump",
+    "when": "editorTextFocus && vim.mode == 'Visual'"
+  },
+  {
+    "key": "ctrl+shift+;",
+    "command": "zoomiz.extendSelection",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "shift+alt+f",
+    "command": "-zoomiz.extendSelection",
     "when": "editorTextFocus"
   }
 ]
